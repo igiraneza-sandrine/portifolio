@@ -1,0 +1,56 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f5f5f5;
+}
+
+header{
+  background:#111;
+  color:white;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+}
+
+nav a{
+  color:white;
+  margin:10px;
+  text-decoration:none;
+}
+
+section{
+  padding:40px;
+}
+
+.hero{
+  text-align:center;
+  background:#007bff;
+  color:white;
+  padding:80px 20px;
+}
+
+#projectList div,
+#skillList div{
+  background:white;
+  margin:10px 0;
+  padding:15px;
+  border-radius:10px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  width:300px;
+}
+
+input, textarea{
+  margin:10px 0;
+  padding:10px;
+}
+
+button{
+  background:#007bff;
+  color:white;
+  border:none;
+  padding:12px;
+}
